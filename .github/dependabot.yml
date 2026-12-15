@@ -4,8 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    labels:
-      - "dependencies"
     groups:
       # All minor + patch bumps in one PR
       minor-and-patch:
@@ -17,13 +15,11 @@ updates:
         update-types:
           - "major"
 
-  # Harmless while there are no workflows; picks up actions once CI exists
+  # Keeps the actions used in .github/workflows up to date
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
-    labels:
-      - "dependencies"
     groups:
       github-actions:
         patterns:
